@@ -1,6 +1,7 @@
 # Ragoria : téléchargements
 
-Ce dépôt contient les installateurs de Ragoria pour Windows, et rien d'autre. Le code source n'y est pas publié.
+Ce dépôt contient les installateurs de Ragoria pour Windows et la [bibliothèque publique](bibliotheque/LISEZMOI.md)
+(21 documents officiels ou sous licence libre). Le code source n'y est pas publié.
 
 - **Télécharger** : [ragoria.vercel.app](https://ragoria.vercel.app/#telecharger), ou la
   [dernière version](../../releases/latest).
